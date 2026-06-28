@@ -1,6 +1,7 @@
 THIRD-PARTY LICENSES
 
 This FFmpeg build includes software under multiple licenses.
+Alternative licenses may be required for commercial use! Ask components vendor for more details in this case.
 
 Included components:
 - FFmpeg (GPLv3)
